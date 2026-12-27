@@ -1,3 +1,5 @@
+# Todos os updates se encontram em Releases!
+
 # 🌴 TrainerDiaz — GTA 6 Mod Menu
 
 Um **Mod Menu** completo, intuitivo e leve para **Grand Theft Auto VI**, projetado para transformar sua experiência em Leonida. Com foco em estabilidade e recursos avançados para o **Jogador**, **Veículos** e **Mundo**, o projeto recebe **atualizações diárias** com novos recursos, correções e otimizações.
